@@ -1,0 +1,13 @@
+target/
+.git/
+.vscode/
+*.md
+README*
+Dockerfile*
+docker-compose*
+node_modules/
+.env
+frontend/node_modules/
+frontend/.git/
+frontend/.vscode/
+frontend/*.log
