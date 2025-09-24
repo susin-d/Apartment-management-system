@@ -1,0 +1,6 @@
+Alice Johnson (Tenant) - Apartment 101
+Bob Smith (Tenant) - Apartment 202
+Charlie Brown (Tenant) - Apartment 301
+David Williams (Owner) - No apartment
+Eve Davis (Admin) - No apartment
+Demo User (Demo) - No apartment

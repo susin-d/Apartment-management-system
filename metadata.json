@@ -1,0 +1,5 @@
+{
+  "name": "Apartment Management System",
+  "description": "A modern, web-based platform to streamline and automate the daily operations of apartment complexes, featuring management of tenants, maintenance requests, and complaints with a clean, responsive UI.",
+  "requestFramePermissions": []
+}
